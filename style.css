@@ -1,0 +1,15 @@
+/* Custom style tambahan di luar AdminLTE/Bootstrap */
+.login-page {
+    background: linear-gradient(135deg, #17a2b8 0%, #007bff 100%);
+}
+.small-box .icon {
+    opacity: 0.4;
+}
+.card-title {
+    font-weight: 600;
+}
+.badge-nilai-A { background-color: #28a745; color:#fff; }
+.badge-nilai-B { background-color: #17a2b8; color:#fff; }
+.badge-nilai-C { background-color: #ffc107; color:#000; }
+.badge-nilai-D { background-color: #fd7e14; color:#fff; }
+.badge-nilai-E { background-color: #dc3545; color:#fff; }
